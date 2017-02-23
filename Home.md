@@ -24,6 +24,12 @@ For users already familiar with the EME, these are some of the highlights of ver
 
 ## Download EME version 4.0
 
+[EME 4.0 Installation Package](https://edg.epa.gov/Public/data/OEI/EMEv4Files/EME_v40_Installer.zip)
+
+[EME Source 4.0 Source Code](https://edg.epa.gov/Public/data/OEI/EMEv4Files/EME_v40_Source_Release.zip)
+
+## Additional EME 4.0 Resources
+
 
 
 
